@@ -38,6 +38,19 @@
           <a href="#delivery">Livraison</a>
           <a href="#reviews">Avis</a>
           <a href="#reserve">Réserver</a>
+          <div class="search-panel nav-search">
+            <label for="car-search">Rechercher</label>
+            <div class="search-box">
+              <input
+                id="car-search"
+                type="search"
+                placeholder="Mercedes, Audi..."
+                autocomplete="off"
+              />
+              <button type="button" id="clear-search">Effacer</button>
+            </div>
+            <p id="search-result-note">Recherchez un modèle disponible.</p>
+          </div>
           <a class="nav-cta" href="#reserve">Réserver Maintenant</a>
         </div>
       </nav>
@@ -112,14 +125,53 @@
         </p>
       </section>
 
+      <section class="section motivation">
+        <div class="section-heading">
+          <p class="eyebrow">Pourquoi louer chez Abdelaziz Car</p>
+          <h2>Une voiture premium change toute l'expérience.</h2>
+          <p>
+            Louer une voiture de luxe, ce n'est pas seulement se déplacer. C'est
+            arriver avec confiance, profiter du Maroc avec confort et créer un
+            moment que les autres remarquent.
+          </p>
+        </div>
+
+        <div class="motivation-grid">
+          <article>
+            <span>01</span>
+            <h3>Image et prestige</h3>
+            <p>
+              Pour un mariage, un rendez-vous, une soirée ou des vacances, la
+              bonne voiture donne immédiatement plus de présence.
+            </p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Confort sans stress</h3>
+            <p>
+              Livraison partout au Maroc, suivi par téléphone et réservation
+              claire pour éviter les surprises le jour de la remise.
+            </p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Plus vous gardez, plus vous gagnez</h3>
+            <p>
+              À partir de 3, 7 et 14 jours, le prix moyen par jour baisse. C'est
+              idéal pour profiter plus longtemps d'une voiture exceptionnelle.
+            </p>
+          </article>
+        </div>
+      </section>
+
       <section id="fleet" class="section fleet-section">
         <div class="section-heading">
           <p class="eyebrow">Choisissez votre conduite</p>
-          <h2>Flotte Premium</h2>
+          <h2>Flotte Premium par Catégorie</h2>
           <p>
-            Les prix changent selon la durée de location. Les réservations plus
-            longues débloquent automatiquement de meilleurs tarifs et une
-            priorité de planning.
+            Explorez les Luxury Cars pour le prestige et les Other Cars pour une
+            location moderne plus accessible. La recherche affiche uniquement les
+            modèles disponibles qui correspondent à votre demande.
           </p>
         </div>
 
@@ -135,6 +187,8 @@
 
         <div id="fleet-grid" class="fleet-grid" aria-live="polite"></div>
       </section>
+
+      <section id="model-page" class="section model-page" aria-live="polite"></section>
 
       <section id="delivery" class="section delivery">
         <div class="delivery-card">
@@ -284,6 +338,56 @@
         </form>
       </section>
     </main>
+
+    <div class="checkout-modal" id="checkout-modal" aria-hidden="true">
+      <div class="checkout-backdrop" data-close-checkout></div>
+      <section class="checkout-dialog" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+        <button class="modal-close" type="button" data-close-checkout aria-label="Fermer">×</button>
+        <form id="checkout-form" class="checkout-form">
+          <p class="eyebrow">Réservation rapide</p>
+          <h2 id="checkout-title">Finaliser votre demande VIP</h2>
+          <p id="checkout-summary"></p>
+
+          <div class="form-row">
+            <label>
+              Date de pickup
+              <input type="date" name="pickup" required />
+            </label>
+            <label>
+              Date de retour
+              <input type="date" name="returnDate" required />
+            </label>
+          </div>
+
+          <label>
+            Heure de pickup
+            <input type="time" name="pickupTime" required />
+          </label>
+
+          <div class="form-row">
+            <label>
+              Nom complet
+              <input type="text" name="fullName" placeholder="Votre nom complet" required />
+            </label>
+            <label>
+              Numéro de téléphone
+              <input type="tel" name="phone" placeholder="+212 6 XX XX XX XX" required />
+            </label>
+          </div>
+
+          <label>
+            Adresse de pickup / livraison
+            <input type="text" name="address" placeholder="Adresse, hôtel, villa ou aéroport" required />
+          </label>
+
+          <button class="button primary full" type="submit">Confirmer ma réservation</button>
+          <p class="secure-note">
+            Aucun paiement en ligne maintenant. L'équipe Abdelaziz Car vous appelle pour confirmer la disponibilité, la livraison et le meilleur prix.
+          </p>
+          <p id="checkout-result" class="form-result" role="status"></p>
+        </form>
+      </section>
+    </div>
 
     <footer class="footer">
       <div>
