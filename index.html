@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abdelaziz Car | Location Premium au Maroc</title>
+    <meta
+      name="description"
+      content="Location de voitures de luxe, supercars et SUV premium avec livraison partout au Maroc."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="#top" aria-label="Accueil Abdelaziz Car">
+          <span class="brand-mark">AC</span>
+          <span>
+            <strong>Abdelaziz Car</strong>
+            <small>Location Premium Maroc</small>
+          </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Ouvrir la navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links">
+          <a href="#fleet">Flotte</a>
+          <a href="#delivery">Livraison</a>
+          <a href="#reviews">Avis</a>
+          <a href="#reserve">Réserver</a>
+          <a class="nav-cta" href="#reserve">Réserver Maintenant</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Location de luxe livrée partout au Maroc</p>
+          <h1>Conduisez la voiture dont tout le monde se souvient.</h1>
+          <p class="hero-text">
+            Abdelaziz Car livre des supercars, berlines de prestige et SUV VIP à
+            Casablanca, Marrakech, Rabat, Tanger, Agadir et dans tout le Maroc.
+            Louez plus longtemps et profitez de meilleurs tarifs par jour.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button primary" href="#fleet">Voir la Flotte</a>
+            <a class="button secondary" href="#chat">Demander la Disponibilité</a>
+          </div>
+
+          <div class="trust-strip" aria-label="Points de confiance location">
+            <span>Voitures vérifiées</span>
+            <span>Suivi par téléphone</span>
+            <span>Livraison partout au Maroc</span>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Offre de location mise en avant">
+          <div class="hero-car">
+            <span class="shine"></span>
+            <p>Supercar en Vedette</p>
+            <h2>Lamborghini Huracan EVO</h2>
+          </div>
+          <div class="deal-card">
+            <span>Avantage longue durée</span>
+            <strong>Économisez jusqu'à 18%</strong>
+            <small>sur les réservations de 7+ jours avec suivi VIP.</small>
+          </div>
+        </aside>
+      </section>
+
+      <section class="stats" aria-label="Performance de location">
+        <article>
+          <strong>24/7</strong>
+          <span>suivi des réservations</span>
+        </article>
+        <article>
+          <strong>12+</strong>
+          <span>modèles premium</span>
+        </article>
+        <article>
+          <strong>100%</strong>
+          <span>couverture livraison Maroc</span>
+        </article>
+        <article>
+          <strong>4.9/5</strong>
+          <span>note expérience client</span>
+        </article>
+      </section>
+
+      <section class="section intro">
+        <div>
+          <p class="eyebrow">Conçu pour inspirer confiance</p>
+          <h2>La clarté des sites américains avec un service VIP marocain.</h2>
+        </div>
+        <p>
+          Chaque voiture affiche le prix par jour, la réduction longue durée,
+          la disponibilité actuelle et la prochaine date disponible si elle est
+          déjà réservée. Le client laisse son numéro pour que l'équipe confirme,
+          conseille et garde la réservation active.
+        </p>
+      </section>
+
+      <section id="fleet" class="section fleet-section">
+        <div class="section-heading">
+          <p class="eyebrow">Choisissez votre conduite</p>
+          <h2>Flotte Premium</h2>
+          <p>
+            Les prix changent selon la durée de location. Les réservations plus
+            longues débloquent automatiquement de meilleurs tarifs et une
+            priorité de planning.
+          </p>
+        </div>
+
+        <div class="fleet-toolbar">
+          <label for="global-days">Jours de location</label>
+          <div class="day-control">
+            <button type="button" data-day-step="-1" aria-label="Réduire les jours de location">-</button>
+            <input id="global-days" type="number" min="1" max="30" value="3" />
+            <button type="button" data-day-step="1" aria-label="Augmenter les jours de location">+</button>
+          </div>
+          <span id="discount-note">3 jours sélectionnés : tarif fidélité actif.</span>
+        </div>
+
+        <div id="fleet-grid" class="fleet-grid" aria-live="polite"></div>
+      </section>
+
+      <section id="delivery" class="section delivery">
+        <div class="delivery-card">
+          <p class="eyebrow">Remise porte à porte</p>
+          <h2>Livraison partout au Maroc.</h2>
+          <p>
+            Aéroport, hôtel, villa, rendez-vous professionnel, mariage ou
+            adresse privée. Donnez-nous la ville et l'heure, Abdelaziz Car
+            organise la remise pour une expérience simple et premium.
+          </p>
+          <div class="city-cloud" aria-label="Villes de livraison populaires">
+            <span>Casablanca</span>
+            <span>Marrakech</span>
+            <span>Rabat</span>
+            <span>Tangier</span>
+            <span>Agadir</span>
+            <span>Fes</span>
+            <span>Essaouira</span>
+            <span>Chefchaouen</span>
+          </div>
+        </div>
+        <div class="delivery-panel">
+          <h3>Pourquoi les clients louent plus longtemps</h3>
+          <ul>
+            <li>Prix moyen par jour plus bas à partir de 3, 7 et 14 jours.</li>
+            <li>Créneaux de livraison prioritaires pour les réservations multi-jours.</li>
+            <li>Suivi dédié par téléphone avant la remise du véhicule.</li>
+            <li>Possibilité d'organiser un changement de voiture pour les longs séjours au Maroc.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="chat" class="section chat-section">
+        <div class="section-heading">
+          <p class="eyebrow">Chat conciergerie</p>
+          <h2>Demandez avant de réserver</h2>
+          <p>
+            Utilisez le chat rapide pour partager votre ville, vos dates et la
+            voiture souhaitée. L'équipe pourra ensuite vous rappeler grâce au
+            formulaire de réservation.
+          </p>
+        </div>
+
+        <div class="chat-shell">
+          <div class="chat-window" id="chat-window" aria-live="polite">
+            <div class="message agent">
+              Bonjour, bienvenue chez Abdelaziz Car. Quelle ville et quelles dates souhaitez-vous ?
+            </div>
+            <div class="message agent">
+              Conseil : 7 jours ou plus donnent un meilleur tarif et une livraison prioritaire.
+            </div>
+          </div>
+          <form class="chat-form" id="chat-form">
+            <input
+              id="chat-input"
+              type="text"
+              placeholder="Exemple : Marrakech, Ferrari, 5 jours"
+              aria-label="Message du chat"
+              required
+            />
+            <button type="submit">Envoyer</button>
+          </form>
+        </div>
+      </section>
+
+      <section id="reviews" class="section reviews">
+        <div class="section-heading">
+          <p class="eyebrow">Preuve sociale</p>
+          <h2>Les clients choisissent la confiance</h2>
+        </div>
+
+        <div class="review-grid">
+          <article>
+            <div class="stars">★★★★★</div>
+            <p>
+              "Le Range Rover a été livré à notre villa à Marrakech à l'heure.
+              Voiture propre, suivi sérieux et retour facile."
+            </p>
+            <strong>Yassine B.</strong>
+          </article>
+          <article>
+            <div class="stars">★★★★★</div>
+            <p>
+              "Nous avons réservé la Porsche pour un week-end puis prolongé à une
+              semaine parce que le prix était intéressant. Service très professionnel."
+            </p>
+            <strong>Sarah M.</strong>
+          </article>
+          <article>
+            <div class="stars">★★★★★</div>
+            <p>
+              "Meilleure expérience de location au Maroc. L'équipe nous a appelés,
+              a confirmé chaque détail et a livré exactement ce qui était promis."
+            </p>
+            <strong>Amine R.</strong>
+          </article>
+        </div>
+      </section>
+
+      <section id="reserve" class="section reservation">
+        <div class="reservation-copy">
+          <p class="eyebrow">Réservez aujourd'hui</p>
+          <h2>Laissez votre numéro. Nous sécurisons la meilleure option.</h2>
+          <p>
+            Une réservation premium demande un suivi rapide. Envoyez votre
+            demande et l'équipe Abdelaziz Car confirmera la disponibilité, la
+            ville de livraison et le meilleur tarif multi-jours.
+          </p>
+          <div class="promise-list">
+            <span>Rappel rapide</span>
+            <span>Livraison claire sans surprise</span>
+            <span>Conseil pour location longue durée</span>
+          </div>
+        </div>
+
+        <form class="reservation-form" id="reservation-form">
+          <label>
+            Nom complet
+            <input type="text" name="name" placeholder="Votre nom" required />
+          </label>
+          <label>
+            Numéro de téléphone
+            <input type="tel" name="phone" placeholder="+212 6 XX XX XX XX" required />
+          </label>
+          <label>
+            Voiture souhaitée
+            <select name="car" id="reservation-car" required>
+              <option value="">Choisissez une voiture</option>
+            </select>
+          </label>
+          <div class="form-row">
+            <label>
+              Jours de location
+              <input type="number" name="days" min="1" max="30" value="3" required />
+            </label>
+            <label>
+              Ville de livraison
+              <input type="text" name="city" placeholder="Marrakech" required />
+            </label>
+          </div>
+          <label>
+            Notes
+            <textarea name="notes" rows="4" placeholder="Aéroport, hôtel, date, heure ou demande spéciale"></textarea>
+          </label>
+          <button class="button primary full" type="submit">Demander un Rappel VIP</button>
+          <p id="reservation-result" class="form-result" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>Abdelaziz Car</strong>
+        <span>Location de voitures premium partout au Maroc.</span>
+      </div>
+      <a href="https://www.instagram.com/abdelaziz_hari?igsh=MW4zZ2RtaWJ4OW8zdw==" target="_blank" rel="noreferrer">
+        Instagram
+      </a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
